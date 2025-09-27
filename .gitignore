@@ -1,0 +1,18 @@
+# Ignore Python cache
+__pycache__/
+
+# Ignore virtual environment
+venv/
+
+# Ignore data folders
+labelled/
+unlabelled/
+simple_test/
+test_the_model/
+save_model/
+*.pth
+# Ignore large or generated files
+merged_df.json
+
+# Ignore Jupyter checkpoints if they exist
+.ipynb_checkpoints/
